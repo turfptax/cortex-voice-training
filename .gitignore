@@ -1,0 +1,7 @@
+# Raw audio files (large, not tracked in git)
+raw_audio/*
+!raw_audio/.gitkeep
+
+# Transcription output files
+transcriptions/*
+!transcriptions/.gitkeep

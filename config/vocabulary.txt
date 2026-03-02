@@ -1,0 +1,38 @@
+# Domain-specific vocabulary for transcription correction
+# These terms appear frequently in Cortex recordings and are often
+# misrecognized by generic Whisper models. Use this list when reviewing
+# and correcting transcriptions before training.
+#
+# Format: correct_spelling | common_misrecognitions
+
+# Project names
+Cortex | cortex, cortects, core text
+TruthSea | truth sea, true sea, truth see
+WhisPlay | whisplay, wisp lay, whisp play
+OpenMuscle | open muscle
+employer | an employer, B well
+
+# Technical terms
+MCP | NCP, MTP, m c p
+BLE | B L E, ble, blee
+ESP32 | ESP 32, esp32
+Pi Zero | pie zero, pi zero
+LoRA | lora, Laura, lower
+PEFT | peft, puffed
+CTranslate2 | c translate 2
+STT | S T T, stt
+
+# Libraries/tools
+Whisper | whisper
+Groq | grok, groc, growth
+Hugging Face | hugging face
+PyTorch | pie torch, pytorch
+arecord | a record
+
+# Architecture terms
+context window | context windows
+token | tokens
+embedding | embeddings
+fine-tune | fine tune, finetune
+inference | inferences
+quantization | quantize

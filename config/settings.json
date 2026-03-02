@@ -1,0 +1,13 @@
+{
+  "pi_host": "10.0.0.132",
+  "pi_user": "turfptax",
+  "pi_recordings_dir": "~/recordings",
+  "groq_api_key": "",
+  "base_whisper_model": "openai/whisper-small",
+  "groq_model": "whisper-large-v3",
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "training_epochs": 3,
+  "training_batch_size": 8,
+  "target_sample_rate": 16000
+}
