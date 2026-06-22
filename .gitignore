@@ -8,3 +8,10 @@ raw_audio/*
 # Transcription output files
 transcriptions/*
 !transcriptions/.gitkeep
+
+# Training data, models, virtualenv (personal voice data; never commit to a public repo)
+dataset/
+models/
+corrected/*
+!corrected/.gitkeep
+venv/

@@ -10,7 +10,6 @@ Cortex | cortex, cortects, core text
 TruthSea | truth sea, true sea, truth see
 WhisPlay | whisplay, wisp lay, whisp play
 OpenMuscle | open muscle
-employer | an employer, B well
 
 # Technical terms
 MCP | NCP, MTP, m c p
